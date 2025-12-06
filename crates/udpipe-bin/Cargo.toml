@@ -1,0 +1,16 @@
+[package]
+name = "udpipe-bin"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "udpipe"
+path = "src/main.rs"
+doctest = false
+doc = false
+test = false
+
+[dependencies]
+anyhow = "1.0.100"
+clap = { version = "4.5.53", features = ["cargo", "derive"] }
+udpipe.workspace = true

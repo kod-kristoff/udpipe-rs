@@ -1,0 +1,7 @@
+[workspace]
+resolver = "3"
+members = ["crates/udpipe","crates/udpipe-bin"]
+
+[workspace.dependencies]
+# local
+udpipe = { "path" = "crates/udpipe" }
