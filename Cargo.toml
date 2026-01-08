@@ -5,3 +5,7 @@ members = ["crates/udpipe","crates/udpipe-bin"]
 [workspace.dependencies]
 # local
 udpipe = { "path" = "crates/udpipe" }
+
+# external
+anyhow = "1.0.100"
+fs-err = { version = "3.2.0", features = ["expose_original_error"] }

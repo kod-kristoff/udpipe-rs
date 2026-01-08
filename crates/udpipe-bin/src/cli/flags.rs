@@ -73,8 +73,8 @@ pub struct Train {
 #[derive(Debug, clap::Args)]
 pub struct Detokenize {
     /// output file template
-    #[arg(long)]
-    pub outfile: Option<PathBuf>,
+    #[arg(long, default_value = "")]
+    pub outfile: String,
     pub raw_text_file: PathBuf,
     pub input_files: Vec<PathBuf>,
 }
